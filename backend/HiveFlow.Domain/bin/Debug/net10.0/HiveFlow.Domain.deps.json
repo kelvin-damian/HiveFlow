@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "HiveFlow.Domain/1.0.0": {
+        "runtime": {
+          "HiveFlow.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HiveFlow.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
