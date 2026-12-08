@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>da8c0f06-19c2-4e16-a7f3-70a5bfdb4d86</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.OpenApi"  />
+    <PackageReference Include="Swashbuckle.AspNetCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HiveFlow.Application\HiveFlow.Application.csproj" />
+    <ProjectReference Include="..\HiveFlow.Infrastructure\HiveFlow.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
