@@ -1,0 +1,16 @@
+C:\Proj\HiveFlow\backend\HiveFlow.Application\bin\Debug\net10.0\HiveFlow.Application.deps.json
+C:\Proj\HiveFlow\backend\HiveFlow.Application\bin\Debug\net10.0\HiveFlow.Application.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Application\bin\Debug\net10.0\HiveFlow.Application.pdb
+C:\Proj\HiveFlow\backend\HiveFlow.Application\bin\Debug\net10.0\HiveFlow.Domain.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Application\bin\Debug\net10.0\HiveFlow.Domain.pdb
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.csproj.AssemblyReference.cache
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.AssemblyInfoInputs.cache
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.AssemblyInfo.cs
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.csproj.CoreCompileInputs.cache
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.sourcelink.json
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.09C07DE4.Up2Date
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\refint\HiveFlow.Application.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\HiveFlow.Application.pdb
+C:\Proj\HiveFlow\backend\HiveFlow.Application\obj\Debug\net10.0\ref\HiveFlow.Application.dll

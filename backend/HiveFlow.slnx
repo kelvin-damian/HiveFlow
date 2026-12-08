@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="HiveFlow.Api/HiveFlow.Api.csproj" />
+  <Project Path="HiveFlow.Application/HiveFlow.Application.csproj" />
+  <Project Path="HiveFlow.Domain/HiveFlow.Domain.csproj" />
+  <Project Path="HiveFlow.Infrastructure/HiveFlow.Infrastructure.csproj" />
+  <Project Path="HiveFlow.Tests/HiveFlow.Tests.csproj" />
+</Solution>
