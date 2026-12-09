@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HiveFlow.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3115fcf57aa60586268938eeec22b36d2f8d5423")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3aeb9b9fb509256f4f7c77ee40ebe59e0fbbe126")]
 [assembly: System.Reflection.AssemblyProductAttribute("HiveFlow.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HiveFlow.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
