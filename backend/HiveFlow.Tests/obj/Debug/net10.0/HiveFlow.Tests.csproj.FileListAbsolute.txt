@@ -101,3 +101,4 @@ C:\Proj\HiveFlow\backend\HiveFlow.Tests\obj\Debug\net10.0\refint\HiveFlow.Tests.
 C:\Proj\HiveFlow\backend\HiveFlow.Tests\obj\Debug\net10.0\HiveFlow.Tests.pdb
 C:\Proj\HiveFlow\backend\HiveFlow.Tests\obj\Debug\net10.0\HiveFlow.Tests.genruntimeconfig.cache
 C:\Proj\HiveFlow\backend\HiveFlow.Tests\obj\Debug\net10.0\ref\HiveFlow.Tests.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Tests\bin\Debug\net10.0\HiveFlow.Tests.runtimeconfig.dev.json
