@@ -18,3 +18,4 @@ C:\Proj\HiveFlow\backend\HiveFlow.Infrastructure\obj\Debug\net10.0\refint\HiveFl
 C:\Proj\HiveFlow\backend\HiveFlow.Infrastructure\obj\Debug\net10.0\HiveFlow.Infrastructure.pdb
 C:\Proj\HiveFlow\backend\HiveFlow.Infrastructure\obj\Debug\net10.0\HiveFlow.Infrastructure.genruntimeconfig.cache
 C:\Proj\HiveFlow\backend\HiveFlow.Infrastructure\obj\Debug\net10.0\ref\HiveFlow.Infrastructure.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Infrastructure\bin\Debug\net10.0\HiveFlow.Infrastructure.runtimeconfig.dev.json

@@ -89,3 +89,16 @@ C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\refint\HiveFlow.Api.dll
 C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HiveFlow.Api.pdb
 C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HiveFlow.Api.genruntimeconfig.cache
 C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\ref\HiveFlow.Api.dll
+C:\Proj\HiveFlow\backend\HiveFlow.Api\bin\Debug\net10.0\HiveFlow.Api.staticwebassets.runtime.json
+C:\Proj\HiveFlow\backend\HiveFlow.Api\bin\Debug\net10.0\HiveFlow.Api.runtimeconfig.dev.json
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\compressed\yyhzcxdmyl-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\compressed\25u12onskl-{0}-2kx3oq45fa-2kx3oq45fa.gz
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\compressed\7k35q5pj2n-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\Proj\HiveFlow\backend\HiveFlow.Api\obj\Debug\net10.0\compressed\n00mba98wj-{0}-ysew0n4kjn-ysew0n4kjn.gz

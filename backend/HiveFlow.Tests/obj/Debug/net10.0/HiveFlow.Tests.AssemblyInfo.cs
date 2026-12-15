@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HiveFlow.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+731c5c8f452b2a0daa9689c9baec88d060a519c0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+acad4894fcc4f0aaa264cf0ce492789894b4405f")]
 [assembly: System.Reflection.AssemblyProductAttribute("HiveFlow.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HiveFlow.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

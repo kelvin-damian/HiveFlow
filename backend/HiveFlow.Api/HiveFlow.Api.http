@@ -1,0 +1,6 @@
+@HiveFlow.Api_HostAddress = http://localhost:5241
+
+GET {{HiveFlow.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

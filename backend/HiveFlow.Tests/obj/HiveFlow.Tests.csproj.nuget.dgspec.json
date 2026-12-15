@@ -13,6 +13,7 @@
         "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
         "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\obj\\",
         "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
@@ -56,6 +57,17 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.4",
+            "Microsoft.EntityFrameworkCore": "10.0.15",
+            "Microsoft.EntityFrameworkCore.Design": "10.0.15",
+            "Microsoft.EntityFrameworkCore.SqlServer": "10.0.15",
+            "Microsoft.NET.Test.Sdk": "17.14.1",
+            "Microsoft.OpenApi": "3.11.0",
+            "Swashbuckle.AspNetCore": "11.0.1",
+            "xunit": "2.9.3",
+            "xunit.runner.visualstudio": "3.1.5"
+          },
           "imports": [
             "net461",
             "net462",
@@ -359,6 +371,7 @@
         "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
         "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\obj\\",
         "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
@@ -398,6 +411,17 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.4",
+            "Microsoft.EntityFrameworkCore": "10.0.15",
+            "Microsoft.EntityFrameworkCore.Design": "10.0.15",
+            "Microsoft.EntityFrameworkCore.SqlServer": "10.0.15",
+            "Microsoft.NET.Test.Sdk": "17.14.1",
+            "Microsoft.OpenApi": "3.11.0",
+            "Swashbuckle.AspNetCore": "11.0.1",
+            "xunit": "2.9.3",
+            "xunit.runner.visualstudio": "3.1.5"
+          },
           "imports": [
             "net461",
             "net462",
@@ -701,6 +725,7 @@
         "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
         "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Tests\\obj\\",
         "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
@@ -750,20 +775,35 @@
           "dependencies": {
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
-              "version": "(, )"
+              "version": "[17.14.1, )",
+              "versionCentrallyManaged": true
             },
             "coverlet.collector": {
               "target": "Package",
-              "version": "(, )"
+              "version": "[6.0.4, )",
+              "versionCentrallyManaged": true
             },
             "xunit": {
               "target": "Package",
-              "version": "(, )"
+              "version": "[2.9.3, )",
+              "versionCentrallyManaged": true
             },
             "xunit.runner.visualstudio": {
               "target": "Package",
-              "version": "(, )"
+              "version": "[3.1.5, )",
+              "versionCentrallyManaged": true
             }
+          },
+          "centralPackageVersions": {
+            "coverlet.collector": "6.0.4",
+            "Microsoft.EntityFrameworkCore": "10.0.15",
+            "Microsoft.EntityFrameworkCore.Design": "10.0.15",
+            "Microsoft.EntityFrameworkCore.SqlServer": "10.0.15",
+            "Microsoft.NET.Test.Sdk": "17.14.1",
+            "Microsoft.OpenApi": "3.11.0",
+            "Swashbuckle.AspNetCore": "11.0.1",
+            "xunit": "2.9.3",
+            "xunit.runner.visualstudio": "3.1.5"
           },
           "imports": [
             "net461",
