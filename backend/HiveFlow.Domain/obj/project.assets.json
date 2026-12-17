@@ -8,24 +8,24 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\": {},
+    "C:\\Users\\Kelvin.Nkwor\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
       "projectName": "HiveFlow.Domain",
-      "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
-      "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
-      "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\obj\\",
+      "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
+      "packagesPath": "C:\\Users\\Kelvin.Nkwor\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "centralPackageVersionsManagementEnabled": true,
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Windows 10 Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Kelvin.Nkwor\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -54,7 +54,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -87,7 +87,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -1,4 +1,5 @@
 
+using HiveFlow.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace HiveFlow.Infrastructure.Persistence;
@@ -10,10 +11,20 @@ public sealed class AppDbContext : DbContext
     {
     }
 
+    public DbSet<User> Users => Set<User>();
+
+    public DbSet<Project> Projects => Set<Project>();
+
+    public DbSet<ProjectMember> ProjectMembers => Set<ProjectMember>();
+
+    public DbSet<ProjectInvitation> ProjectInvitations =>
+        Set<ProjectInvitation>();
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
 
-        // Entity configurations will be registered here.
+        modelBuilder.ApplyConfigurationsFromAssembly(
+            typeof(AppDbContext).Assembly);
     }
 }

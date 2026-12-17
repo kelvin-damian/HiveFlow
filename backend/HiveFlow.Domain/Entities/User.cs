@@ -34,6 +34,15 @@ namespace HiveFlow.Domain.Entities
 
         public string PasswordHash { get; private set; } = string.Empty;
 
+        public ICollection<ProjectMember> ProjectMemberships { get; private set; }
+            = new List<ProjectMember>();
+
+        public ICollection<Project> OwnedProjects { get; private set; }
+            = new List<Project>();
+
+        public ICollection<ProjectInvitation> SentInvitations { get; private set; }
+            = new List<ProjectInvitation>();
+
         public DateTimeOffset CreatedAt { get; private set; }
 
         public DateTimeOffset? UpdatedAt { get; private set; }

@@ -1,24 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj": {}
+    "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj": {}
   },
   "projects": {
-    "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj": {
+    "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj",
+        "projectUniqueName": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj",
         "projectName": "HiveFlow.Api",
-        "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj",
-        "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
-        "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Api\\obj\\",
+        "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Api\\HiveFlow.Api.csproj",
+        "packagesPath": "C:\\Users\\Kelvin.Nkwor\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Api\\obj\\",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Windows 10 Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Kelvin.Nkwor\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -35,11 +35,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj": {
-                "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj"
+              "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj": {
+                "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj"
               },
-              "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj": {
-                "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj"
+              "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj"
               }
             }
           }
@@ -54,7 +54,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -107,7 +107,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -525,21 +525,21 @@
         }
       }
     },
-    "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj": {
+    "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj",
+        "projectUniqueName": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj",
         "projectName": "HiveFlow.Application",
-        "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj",
-        "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
-        "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\obj\\",
+        "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj",
+        "packagesPath": "C:\\Users\\Kelvin.Nkwor\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\obj\\",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Windows 10 Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Kelvin.Nkwor\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -556,8 +556,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj": {
-                "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj"
+              "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj": {
+                "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj"
               }
             }
           }
@@ -572,7 +572,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -605,7 +605,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -883,21 +883,21 @@
         }
       }
     },
-    "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj": {
+    "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
         "projectName": "HiveFlow.Domain",
-        "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
-        "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
-        "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\obj\\",
+        "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj",
+        "packagesPath": "C:\\Users\\Kelvin.Nkwor\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Windows 10 Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Kelvin.Nkwor\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -926,7 +926,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -959,7 +959,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1237,21 +1237,21 @@
         }
       }
     },
-    "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj": {
+    "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj",
         "projectName": "HiveFlow.Infrastructure",
-        "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Windows 10 Pro\\.nuget\\packages\\",
-        "outputPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Infrastructure\\obj\\",
+        "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Infrastructure\\HiveFlow.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Kelvin.Nkwor\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "centralPackageVersionsManagementEnabled": true,
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Windows 10 Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Kelvin.Nkwor\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1268,11 +1268,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj": {
-                "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj"
+              "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj": {
+                "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Application\\HiveFlow.Application.csproj"
               },
-              "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj": {
-                "projectPath": "C:\\Proj\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj"
+              "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj": {
+                "projectPath": "C:\\Users\\Kelvin.Nkwor\\Documents\\HiveFlow\\backend\\HiveFlow.Domain\\HiveFlow.Domain.csproj"
               }
             }
           }
@@ -1287,7 +1287,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -1339,7 +1339,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
