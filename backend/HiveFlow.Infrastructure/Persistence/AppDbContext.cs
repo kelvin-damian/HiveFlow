@@ -20,6 +20,8 @@ public sealed class AppDbContext : DbContext
     public DbSet<ProjectInvitation> ProjectInvitations =>
         Set<ProjectInvitation>();
 
+    public DbSet<ProjectTask> Tasks => Set<ProjectTask>();
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);

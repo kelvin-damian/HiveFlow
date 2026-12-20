@@ -41,6 +41,9 @@ namespace HiveFlow.Domain.Entities
         public ICollection<ProjectInvitation> Invitations { get; private set; }
             = new List<ProjectInvitation>();
 
+        public ICollection<ProjectTask> Tasks { get; private set; }
+            = new List<ProjectTask>();
+
         public DateTimeOffset CreatedAt { get; private set; }
 
         public DateTimeOffset? UpdatedAt { get; private set; }
