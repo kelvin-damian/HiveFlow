@@ -65,6 +65,8 @@ namespace HiveFlow.Domain.Entities
         public User? CreatedByUser { get; private set; }
 
         public User? DeletedByUser { get; private set; }
+        public ICollection<Comment> Comments { get; private set; }
+            = new List<Comment>();
 
         public static ProjectTask Create(
             int projectId,

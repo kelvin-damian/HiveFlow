@@ -43,6 +43,14 @@ namespace HiveFlow.Domain.Entities
         public ICollection<ProjectInvitation> SentInvitations { get; private set; }
             = new List<ProjectInvitation>();
 
+        public ICollection<Comment> AuthoredComments { get; private set; }
+            = new List<Comment>();
+
+        public ICollection<Comment> DeletedComments { get; private set; }
+            = new List<Comment>();
+        public ICollection<ActivityLog> PerformedActivities { get; private set; }
+            = new List<ActivityLog>();
+
         public DateTimeOffset CreatedAt { get; private set; }
 
         public DateTimeOffset? UpdatedAt { get; private set; }

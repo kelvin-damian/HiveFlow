@@ -43,6 +43,8 @@ namespace HiveFlow.Domain.Entities
 
         public ICollection<ProjectTask> Tasks { get; private set; }
             = new List<ProjectTask>();
+        public ICollection<ActivityLog> ActivityLogs { get; private set; }
+        = new List<ActivityLog>();
 
         public DateTimeOffset CreatedAt { get; private set; }
 

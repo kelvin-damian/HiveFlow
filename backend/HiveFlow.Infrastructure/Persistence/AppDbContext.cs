@@ -21,6 +21,8 @@ public sealed class AppDbContext : DbContext
         Set<ProjectInvitation>();
 
     public DbSet<ProjectTask> Tasks => Set<ProjectTask>();
+    public DbSet<Comment> Comments => Set<Comment>();
+    public DbSet<ActivityLog> ActivityLogs => Set<ActivityLog>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
